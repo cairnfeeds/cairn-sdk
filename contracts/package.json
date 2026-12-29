@@ -1,0 +1,36 @@
+{
+  "name": "@cairnfeeds/contracts",
+  "version": "0.1.1",
+  "description": "Solidity helpers for Cairn price feeds: ICairnFeed, CairnReader (safe read with a max age and decimals scaling) and MockCairnFeed for tests. Beta.",
+  "license": "MIT",
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "foundry.toml"
+  ],
+  "scripts": {
+    "test": "forge test"
+  },
+  "keywords": [
+    "cairn",
+    "oracle",
+    "price-feed",
+    "solidity",
+    "foundry",
+    "hardhat"
+  ],
+  "homepage": "https://docs.cairnfeeds.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cairnfeeds/cairn-sdk.git",
+    "directory": "contracts"
+  },
+  "bugs": {
+    "url": "https://github.com/cairnfeeds/cairn-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

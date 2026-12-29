@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cairn widgets demo</title>
+<link rel="stylesheet" href="./demo.css">
+<script type="module" src="../src/cairn-widgets.js"></script>
+<script type="module" src="./demo.js"></script>
+</head>
+<body>
+<main>
+  <h1>Cairn widgets</h1>
+  <p>Live from Kinetiq Elysium. Beta: every signer is run by Gully Labs today. This page is served with a strict Content Security Policy and Trusted Types.</p>
+  <p><button id="theme" type="button">Theme: auto</button></p>
+  <section>
+    <h2>Price</h2>
+    <div class="grid">
+      <cairn-price feed="ETH/USD"></cairn-price>
+      <cairn-price feed="BTC/USD"></cairn-price>
+      <cairn-price feed="HYPE/USD" digits="3"></cairn-price>
+      <cairn-price feed="USDC/USD"></cairn-price>
+    </div>
+    <p>Inline: ETH is <cairn-price feed="ETH/USD" variant="inline"></cairn-price> and BTC is <cairn-price feed="BTC/USD" variant="inline"></cairn-price>.</p>
+  </section>
+  <section>
+    <h2>Chart</h2>
+    <div class="grid"><cairn-chart feed="ETH/USD" points="24"></cairn-chart><cairn-chart feed="HYPE/USD" points="12"></cairn-chart></div>
+  </section>
+  <section>
+    <h2>Feed status</h2>
+    <div class="grid"><cairn-feed-status feed="ETH/USD"></cairn-feed-status><cairn-feed-status feed="NOPE/USD"></cairn-feed-status></div>
+  </section>
+  <section>
+    <h2>Badge</h2>
+    <cairn-badge></cairn-badge>
+  </section>
+</main>
+</body>
+</html>

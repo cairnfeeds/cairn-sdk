@@ -1,0 +1,68 @@
+{
+  "name": "@cairnfeeds/sdk",
+  "version": "0.1.1",
+  "description": "Read Cairn price feeds with viem: latest price with freshness flags, rounds, signers, pull updates. Beta.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "prepack": "npm run build && node scripts/check-files.mjs",
+    "gen": "node ../scripts/gen-addresses.mjs",
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/unit.test.mjs test/cjs.test.cjs",
+    "test:live": "node --test test/live.test.mjs",
+    "test:fork": "node --test test/fork.test.mjs"
+  },
+  "peerDependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "viem": "^2.21.0"
+  },
+  "keywords": [
+    "cairn",
+    "oracle",
+    "price-feed",
+    "viem",
+    "elysium"
+  ],
+  "homepage": "https://docs.cairnfeeds.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cairnfeeds/cairn-sdk.git",
+    "directory": "sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/cairnfeeds/cairn-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

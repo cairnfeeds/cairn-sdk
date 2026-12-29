@@ -1,0 +1,56 @@
+{
+  "name": "@cairnfeeds/widgets",
+  "version": "0.1.0",
+  "description": "Framework-free web components for Cairn price feeds: price, chart, feed status and badge. Strict-CSP safe, light and dark. Beta.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/cairn-widgets.js",
+  "module": "./src/cairn-widgets.js",
+  "types": "./cairn-widgets.d.ts",
+  "exports": {
+    ".": {
+      "types": "./cairn-widgets.d.ts",
+      "default": "./src/cairn-widgets.js"
+    },
+    "./data": {
+      "types": "./cairn-widgets.d.ts",
+      "default": "./src/data.js"
+    },
+    "./assets/*": "./assets/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "assets",
+    "cairn-widgets.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "./src/cairn-widgets.js"
+  ],
+  "scripts": {
+    "test": "node --test test/data.test.mjs",
+    "test:browser": "node test/browser.mjs",
+    "demo": "node demo/serve.mjs"
+  },
+  "keywords": [
+    "cairn",
+    "oracle",
+    "price-feed",
+    "web-components",
+    "widget"
+  ],
+  "homepage": "https://docs.cairnfeeds.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cairnfeeds/cairn-sdk.git",
+    "directory": "widgets"
+  },
+  "bugs": {
+    "url": "https://github.com/cairnfeeds/cairn-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

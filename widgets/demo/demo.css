@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, sans-serif; background: #F4EFE7; color: #2A231C; }
+body.dark { background: #19150F; color: #F1EAE0; }
+@media (prefers-color-scheme: dark) { body:not(.light) { background: #19150F; color: #F1EAE0; } }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.grid > * { display: block; }
+button { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid currentColor; background: none; color: inherit; font: inherit; cursor: pointer; }
+h2 { margin-top: 32px; }
+/* Reserve room before the script has loaded, so nothing jumps when the widgets appear. */
+.grid > cairn-price:not(:defined) { min-height: 141px; }
+.grid > cairn-chart:not(:defined) { min-height: 240px; }
+.grid > cairn-feed-status:not(:defined) { min-height: 220px; }
+cairn-badge:not(:defined) { display: inline-block; width: 176px; height: 44px; }

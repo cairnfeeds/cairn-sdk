@@ -1,0 +1,13 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+cache_path = "cache"
+solc = "0.8.26"
+optimizer = true
+optimizer_runs = 200
+# No dependencies: the tests declare the few cheatcodes they use (test/Vm.sol).
+libs = []
+
+[fuzz]
+runs = 512
